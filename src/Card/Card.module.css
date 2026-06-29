@@ -1,0 +1,42 @@
+.card{
+  max-width: 250px;
+  text-align: center;
+  padding-bottom: 10px;
+  margin: 10px;
+  display: inline-block;
+  overflow: hidden;
+
+  border-radius: 10px;
+  background-color: #ffffff;
+  border: 1px solid #F9A4A1;
+
+  transition: all 300ms ease;
+}
+.card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px #F5636650;
+}
+.card:hover .cardImage{
+  transform: scale(1.1);
+}
+.cardImage{
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px 10px 0px 0px;
+  
+  transition: transform 300ms ease;
+}
+.cardImagePlaceholder{
+  width: 250px;
+  height: 250px;
+  background-color: #f5f5f5;
+  border-radius: 10px 10px 0px 0px;
+}
+.cardTitle{
+  color: #F56366;
+}
+.cardDesc{
+  color: #8a3436;
+}
